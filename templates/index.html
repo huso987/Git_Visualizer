@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Git Graph</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body class="bg-slate-900 text-white">
+
+<div class="max-w-6xl mx-auto p-8">
+  <h1 class="text-3xl font-bold mb-6">Git Commit Graph</h1>
+
+  <div class="flex gap-2 mb-6">
+    <input
+      id="repo"
+      class="flex-1 p-3 rounded bg-slate-800 border border-slate-700"
+      placeholder="https://github.com/user/repo"
+    />
+    <button
+      onclick="generate()"
+      class="bg-blue-600 px-6 rounded font-semibold"
+    >
+      Generate
+    </button>
+  </div>
+
+  <div id="graph" class="bg-slate-800 rounded-lg"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
